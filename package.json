@@ -1,0 +1,11 @@
+{
+  "name": "cucutime",
+  "version": "1.0.0",
+  "description": "Generate personalized children's-song ideas for any name and theme — API, remote MCP server and CLI. Free, no API key.",
+  "bin": { "cucutime": "bin/cucutime.js" },
+  "keywords": ["mcp","mcp-server","model-context-protocol","api","cli","openapi","kids","children","songs","ai-agents","llms-txt"],
+  "homepage": "https://cucutime.org/developers",
+  "repository": { "type": "git", "url": "https://github.com/softdevfz/cucutime.git" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
